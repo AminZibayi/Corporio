@@ -16,4 +16,6 @@ import "./assets/js/alert";
 
 import "./script";
 
+import "./gmap";
+
 import "./form-handler";
